@@ -366,6 +366,43 @@ const database = {
                   'Nesse mesmo retangulo onde aparecerá o CT-e, nessa mesma linha o checkbox de <strong>"Complementado"</strong> deverá ser marcado antes de incializar a emissão do CT-e complementar. Ainda nessa mesma área da tela, arraste a janela até encontrar a coluan de <strong>Aliq ICMS</strong>, esse número deverá ser informado abaixo em seu respectino campo, por isso, guarde o número dessa coluna.',
                 image: '/images/Complementar/busca.png',
               },
+              {
+                id: 7,
+                instruction:
+                  'Na área abaixo, devemos preencher alguns campos que serão necessários para a emissão do CT-e complementar.',
+              },
+              {
+                id: 8,
+                instruction:
+                  '1. Começamos com a data de emissão, sempre a data da qual está sendo emitido o complementar.',
+              },
+              {
+                id: 9,
+                instruction:
+                  '2. Logo abaixo, devemos informar o Código de substituição tributária (CST) e essa informação irá depender unicamente da <strong>Aliq ICMS</strong> na parte superior, sempre que o número for maior que zero, marcamos a primeira opção "00 Tributação normal do ICMS", se for igual a 0, marcamos a opção "40 - ICMS Isenção".',
+              },
+              {
+                id: 10,
+                instruction:
+                  '3. Preenchido o CST, deverá ser marcado no campo Alíq %, o mesmo número que se vê no topo da janela. Se for igual a 0, não tem necessidade de mexer.',
+              },
+              {
+                id: 11,
+                instruction:
+                  '4. Em base de Cálculo, definimos o valor que será complementado nesse CT-e. Esse mesmo valor deverá ser informado em "Valor Frete (Com ICMS)',
+              },
+              {
+                id: 12,
+                instruction:
+                  '5. Um pouco mais abaixo, existem algumas linhas que dizem respeito a observação que irá acompanhar esse CT-e complementar. Sempre muito importante para definirmos a finalidade desse CT-e complementar.',
+                image: '/images/Complementar/preenchimento.png',
+              },
+              {
+                id: 13,
+                instruction:
+                  'Em alguns casos específicos, como a Amcor, é necessário que seja informado além dos campos acima, a Característica Adicional desse CT-e, clicando na lupa ao lado, devemos informar a finalidade desse CT-e, se o complemento é para um ajudante, para uma diária, uma estadia, etc...',
+                image: '/images/Complementar/caracAd.png',
+              },
             ],
           },
         ],
