@@ -403,6 +403,40 @@ const database = {
                   'Em alguns casos específicos, como a Amcor, é necessário que seja informado além dos campos acima, a Característica Adicional desse CT-e, clicando na lupa ao lado, devemos informar a finalidade desse CT-e, se o complemento é para um ajudante, para uma diária, uma estadia, etc...',
                 image: '/images/Complementar/caracAd.png',
               },
+              {
+                id: 14,
+                instruction:
+                  'Assim que todas as informações estiverem preenchidas e conferidas, clicamos na opção de emissão logo no rodapé da tela. Essa opção irá emitir uma númeração de CT-e complementar, porém, não autorizada no sefaz.',
+                image: '/images/Complementar/emitir.png',
+              },
+              {
+                id: 15,
+                instruction:
+                  'É necessário anotar a numeração do CT-e denotada no aviso, como no exemplo abaixo.',
+                image: '/images/Complementar/aviso.png',
+              },
+              {
+                id: 16,
+                instruction:
+                  'Marcamos a númeração do CT-e gerado e devemos buscar essa mesma numeração utilizando o caminho -> Atualizações -> Conhecimento de Transporte Eletrônico (CTE) -> Emissão Avulsa',
+                image: '/images/Complementar/caminho2.png',
+              },
+              {
+                id: 17,
+                instruction:
+                  'Por último, buscamos o CT-e emitido lá no complementar, utilizando a BUSCA da nova tela aberta.',
+              },
+              {
+                id: 18,
+                instruction:
+                  'Conferimos se todas as informações batem com o que fizemos durante a emissão do CT-e complementar. Se o CT-e buscado é realmente o complementar feito, se os valores condizem com o informado e nos casos da característica adicional mencionada, se está devidamente preenchida.',
+                image: '/images/Complementar/conferir.png',
+              },
+              {
+                id: 19,
+                instruction:
+                  'Após conferência, basta clicar no botão que enviará o CT-e para o sefaz logo abaixo na tela escrito "CTe". Após o processo de envio, uma mensagem de aviso será emitida na tela, onde definira se o CT-e foi autorizado no sefaz ou não. Fechando o aviso, podemos conferir se os 44 dígitos de autorização foi gerado na chave, se sim, o CT-e está devidamente autorizado. Se não, basta seguir o que a mensagem de aviso ao final diz.',
+              },
             ],
           },
         ],
