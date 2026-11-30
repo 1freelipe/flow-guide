@@ -60,6 +60,8 @@ export const SubTitle = styled.h2`
 
   span {
     text-decoration: underline;
+    color: #23a9f2;
+    cursor: pointer;
   }
 
   @media (max-width: 1378px) {

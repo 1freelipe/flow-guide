@@ -319,7 +319,6 @@ const database = {
           {
             id: 'cte-redespacho',
             title: 'CT-e de Redespacho',
-            steps: [{ id: 1, instruction: 'qwopdkqpow' }],
           },
           { id: 'cte-subcontratação', title: 'CT-e de Subcontratação' },
           {
