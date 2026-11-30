@@ -329,7 +329,45 @@ const database = {
               { id: 'dev-rateio', title: 'OPT Rateio' },
             ],
           },
-          { id: 'cte-complementar', title: 'CT-e Complementar' },
+          {
+            id: 'cte-complementar',
+            title: 'CT-e Complementar',
+            steps: [
+              {
+                id: 1,
+                instruction:
+                  'Para iniciar, devemos acessar o item de menu dentro do módulo TMS, que nos dará a opção de começar a desenvolver um CT-e complementar.',
+                image: '/images/Complementar/caminho.png',
+              },
+              {
+                id: 2,
+                instruction:
+                  'Assim que acessado o caminho acima, a tela para emissão será essa visualizada abaixo.',
+              },
+              {
+                id: 3,
+                instruction:
+                  'Primeiramente, devemos buscar o CT-e que será complementado, aquele que terá um complemento no valor de frete devido a alguma situação.',
+                image: '/images/Complementar/telaComplementar.png',
+              },
+              {
+                id: 4,
+                instruction:
+                  'O número do CT-e deverá ser buscado conforme o exemplo de buscador abaixo.',
+              },
+              {
+                id: 5,
+                instruction:
+                  'Note que, o CT-e buscado deverá aparecer na linha do topo da tela, onde antes estava vazio ao acessar essa tela.',
+              },
+              {
+                id: 6,
+                instruction:
+                  'Nesse mesmo retangulo onde aparecerá o CT-e, nessa mesma linha o checkbox de <strong>"Complementado"</strong> deverá ser marcado antes de incializar a emissão do CT-e complementar. Ainda nessa mesma área da tela, arraste a janela até encontrar a coluan de <strong>Aliq ICMS</strong>, esse número deverá ser informado abaixo em seu respectino campo, por isso, guarde o número dessa coluna.',
+                image: '/images/Complementar/busca.png',
+              },
+            ],
+          },
         ],
       },
       {
